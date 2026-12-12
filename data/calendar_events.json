@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:13:34.216247+08:00",
+  "generated_at": "2026-12-12T22:36:46.626153+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
@@ -15,7 +15,7 @@
       "source": "yahoo-fallback",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:35.852915+08:00"
+      "fetched_at": "2026-12-12T22:36:47.953717+08:00"
     },
     {
       "event_id": "tw_2317_2026-12-14",
@@ -30,7 +30,7 @@
       "source": "yahoo-fallback",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:35.852926+08:00"
+      "fetched_at": "2026-12-12T22:36:47.953729+08:00"
     },
     {
       "event_id": "tw_2454_2026-12-16",
@@ -45,7 +45,7 @@
       "source": "yahoo-fallback",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:35.852931+08:00"
+      "fetched_at": "2026-12-12T22:36:47.953734+08:00"
     },
     {
       "event_id": "tw_1301_2026-12-18",
@@ -60,7 +60,7 @@
       "source": "yahoo-fallback",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:35.852935+08:00"
+      "fetched_at": "2026-12-12T22:36:47.953739+08:00"
     }
   ],
   "intl": [
@@ -76,7 +76,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:36.318057+08:00"
+      "fetched_at": "2026-12-12T22:36:48.292243+08:00"
     },
     {
       "event_id": "eu_4_2026-12-15",
@@ -90,7 +90,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:36.318125+08:00"
+      "fetched_at": "2026-12-12T22:36:48.292280+08:00"
     },
     {
       "event_id": "us_2_2026-12-16",
@@ -104,7 +104,7 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:36.318098+08:00"
+      "fetched_at": "2026-12-12T22:36:48.292260+08:00"
     },
     {
       "event_id": "us_3_2026-12-17",
@@ -118,7 +118,7 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:36.318112+08:00"
+      "fetched_at": "2026-12-12T22:36:48.292269+08:00"
     },
     {
       "event_id": "gb_5_2026-12-18",
@@ -132,7 +132,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-12T07:13:36.318135+08:00"
+      "fetched_at": "2026-12-12T22:36:48.292289+08:00"
     }
   ]
 }
