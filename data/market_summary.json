@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "timezone": "Asia/Taipei",
-  "updated_at": "2026-12-12T22:36:48.356441+08:00",
+  "updated_at": "2026-12-13T14:20:00.401317+08:00",
   "groups": [
     {
       "label": "Asia",
@@ -16,7 +16,7 @@
           "change": -2065.73,
           "change_percent": -5.31,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.083811+08:00",
+          "updated_at": "2026-12-13T14:20:00.287853+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -29,7 +29,7 @@
           "change": -2249.43,
           "change_percent": -3.76,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.088107+08:00",
+          "updated_at": "2026-12-13T14:20:00.313083+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -42,7 +42,7 @@
           "change": -286.77,
           "change_percent": -5.36,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.092333+08:00",
+          "updated_at": "2026-12-13T14:20:00.305311+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -55,7 +55,7 @@
           "change": -197.02,
           "change_percent": -0.88,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.146915+08:00",
+          "updated_at": "2026-12-13T14:20:00.321846+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -75,7 +75,7 @@
           "change": 19.6,
           "change_percent": 0.28,
           "direction": "up",
-          "updated_at": "2026-12-12T22:36:48.157206+08:00",
+          "updated_at": "2026-12-13T14:20:00.296026+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -88,7 +88,7 @@
           "change": 253.62,
           "change_percent": 1.09,
           "direction": "up",
-          "updated_at": "2026-12-12T22:36:48.152403+08:00",
+          "updated_at": "2026-12-13T14:20:00.309095+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -101,7 +101,7 @@
           "change": 372.89,
           "change_percent": 4.24,
           "direction": "up",
-          "updated_at": "2026-12-12T22:36:48.075948+08:00",
+          "updated_at": "2026-12-13T14:20:00.318130+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -121,7 +121,7 @@
           "change": -2.1,
           "change_percent": -0.06,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.161103+08:00",
+          "updated_at": "2026-12-13T14:20:00.302425+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -130,11 +130,11 @@
           "symbol": "BZ=F",
           "name": "Brent Oil",
           "group": "Commodities",
-          "price": 84.77,
-          "change": -5.41,
-          "change_percent": -6.0,
+          "price": 83.04,
+          "change": -7.14,
+          "change_percent": -7.92,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.355673+08:00",
+          "updated_at": "2026-12-13T14:20:00.379961+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -147,7 +147,7 @@
           "change": -4.71,
           "change_percent": -5.75,
           "direction": "down",
-          "updated_at": "2026-12-12T22:36:48.297892+08:00",
+          "updated_at": "2026-12-13T14:20:00.390605+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
