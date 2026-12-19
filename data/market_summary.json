@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "timezone": "Asia/Taipei",
-  "updated_at": "2026-12-19T19:49:56.697927+08:00",
+  "updated_at": "2026-12-20T00:53:54.375619+08:00",
   "groups": [
     {
       "label": "Asia",
       "count": 4,
-      "active": 3,
+      "active": 4,
       "items": [
         {
           "symbol": "^TWII",
@@ -16,7 +16,7 @@
           "change": 170.15,
           "change_percent": 0.44,
           "direction": "up",
-          "updated_at": "2026-12-19T19:49:56.530866+08:00",
+          "updated_at": "2026-12-20T00:53:54.134574+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -29,7 +29,7 @@
           "change": 716.39,
           "change_percent": 1.2,
           "direction": "up",
-          "updated_at": "2026-12-19T19:49:56.579977+08:00",
+          "updated_at": "2026-12-20T00:53:54.159282+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -42,7 +42,7 @@
           "change": -3.18,
           "change_percent": -0.06,
           "direction": "down",
-          "updated_at": "2026-12-19T19:49:56.536448+08:00",
+          "updated_at": "2026-12-20T00:53:54.125141+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -51,15 +51,14 @@
           "symbol": "^HSI",
           "name": "Hong Kong",
           "group": "Asia",
-          "price": null,
-          "change": null,
-          "change_percent": null,
-          "direction": "flat",
-          "updated_at": "2026-12-19T19:49:55.887426+08:00",
+          "price": 22006.64,
+          "change": 133.97,
+          "change_percent": 0.61,
+          "direction": "up",
+          "updated_at": "2026-12-20T00:53:54.148880+08:00",
           "timezone": "Asia/Taipei",
-          "source": "fallback",
-          "status": "unavailable",
-          "message": "database is locked"
+          "source": "yfinance",
+          "status": "ok"
         }
       ]
     },
@@ -76,7 +75,7 @@
           "change": 104.73,
           "change_percent": 1.46,
           "direction": "up",
-          "updated_at": "2026-12-19T19:49:56.567351+08:00",
+          "updated_at": "2026-12-20T00:53:54.221052+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -89,7 +88,7 @@
           "change": 468.0,
           "change_percent": 1.92,
           "direction": "up",
-          "updated_at": "2026-12-19T19:49:56.546202+08:00",
+          "updated_at": "2026-12-20T00:53:54.129505+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -102,7 +101,7 @@
           "change": 14.38,
           "change_percent": 0.14,
           "direction": "up",
-          "updated_at": "2026-12-19T19:49:56.550560+08:00",
+          "updated_at": "2026-12-20T00:53:54.229543+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -122,7 +121,7 @@
           "change": -56.7,
           "change_percent": -1.52,
           "direction": "down",
-          "updated_at": "2026-12-19T19:49:56.574969+08:00",
+          "updated_at": "2026-12-20T00:53:54.152125+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -135,7 +134,7 @@
           "change": 0.36,
           "change_percent": 0.4,
           "direction": "up",
-          "updated_at": "2026-12-19T19:49:56.541461+08:00",
+          "updated_at": "2026-12-20T00:53:54.307682+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -148,7 +147,7 @@
           "change": -0.26,
           "change_percent": -0.32,
           "direction": "down",
-          "updated_at": "2026-12-19T19:49:56.696302+08:00",
+          "updated_at": "2026-12-20T00:53:54.375036+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
