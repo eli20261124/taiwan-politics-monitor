@@ -1,25 +1,26 @@
 {
   "status": "ok",
   "timezone": "Asia/Taipei",
-  "updated_at": "2026-12-21T03:54:38.961387+08:00",
+  "updated_at": "2026-12-21T07:19:53.999940+08:00",
   "groups": [
     {
       "label": "Asia",
       "count": 4,
-      "active": 4,
+      "active": 3,
       "items": [
         {
           "symbol": "^TWII",
           "name": "Taiwan",
           "group": "Asia",
-          "price": 38437.38,
-          "change": 170.15,
-          "change_percent": 0.44,
-          "direction": "up",
-          "updated_at": "2026-12-21T03:54:38.795395+08:00",
+          "price": null,
+          "change": null,
+          "change_percent": null,
+          "direction": "flat",
+          "updated_at": "2026-12-21T07:19:53.703549+08:00",
           "timezone": "Asia/Taipei",
-          "source": "yfinance",
-          "status": "ok"
+          "source": "fallback",
+          "status": "unavailable",
+          "message": "database is locked"
         },
         {
           "symbol": "^N225",
@@ -29,7 +30,7 @@
           "change": 716.39,
           "change_percent": 1.2,
           "direction": "up",
-          "updated_at": "2026-12-21T03:54:38.826832+08:00",
+          "updated_at": "2026-12-21T07:19:53.938984+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -42,7 +43,7 @@
           "change": -3.18,
           "change_percent": -0.06,
           "direction": "down",
-          "updated_at": "2026-12-21T03:54:38.868620+08:00",
+          "updated_at": "2026-12-21T07:19:53.942449+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -55,7 +56,7 @@
           "change": 133.97,
           "change_percent": 0.61,
           "direction": "up",
-          "updated_at": "2026-12-21T03:54:38.811260+08:00",
+          "updated_at": "2026-12-21T07:19:53.949658+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -75,7 +76,7 @@
           "change": 104.73,
           "change_percent": 1.46,
           "direction": "up",
-          "updated_at": "2026-12-21T03:54:38.835343+08:00",
+          "updated_at": "2026-12-21T07:19:53.929248+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -88,7 +89,7 @@
           "change": 468.0,
           "change_percent": 1.92,
           "direction": "up",
-          "updated_at": "2026-12-21T03:54:38.839158+08:00",
+          "updated_at": "2026-12-21T07:19:53.916272+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -101,7 +102,7 @@
           "change": 14.38,
           "change_percent": 0.14,
           "direction": "up",
-          "updated_at": "2026-12-21T03:54:38.831585+08:00",
+          "updated_at": "2026-12-21T07:19:53.920563+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -118,10 +119,10 @@
           "name": "Gold",
           "group": "Commodities",
           "price": 3677.9,
-          "change": -56.7,
-          "change_percent": -1.52,
-          "direction": "down",
-          "updated_at": "2026-12-21T03:54:38.810594+08:00",
+          "change": 0.0,
+          "change_percent": 0.0,
+          "direction": "up",
+          "updated_at": "2026-12-21T07:19:53.924525+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -131,10 +132,10 @@
           "name": "Brent Oil",
           "group": "Commodities",
           "price": 87.8,
-          "change": -1.86,
-          "change_percent": -2.07,
+          "change": -2.22,
+          "change_percent": -2.47,
           "direction": "down",
-          "updated_at": "2026-12-21T03:54:38.917611+08:00",
+          "updated_at": "2026-12-21T07:19:53.935095+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -144,10 +145,10 @@
           "name": "WTI Oil",
           "group": "Commodities",
           "price": 80.69,
-          "change": -0.82,
-          "change_percent": -1.01,
+          "change": -0.56,
+          "change_percent": -0.69,
           "direction": "down",
-          "updated_at": "2026-12-21T03:54:38.960871+08:00",
+          "updated_at": "2026-12-21T07:19:53.999194+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
