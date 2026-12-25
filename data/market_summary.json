@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "timezone": "Asia/Taipei",
-  "updated_at": "2026-12-25T21:30:09.490482+08:00",
+  "updated_at": "2026-12-26T03:41:31.717486+08:00",
   "groups": [
     {
       "label": "Asia",
@@ -16,7 +16,7 @@
           "change": 768.89,
           "change_percent": 2.06,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.322348+08:00",
+          "updated_at": "2026-12-26T03:41:31.450797+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -25,11 +25,11 @@
           "symbol": "^N225",
           "name": "Japan",
           "group": "Asia",
-          "price": 60245.04,
-          "change": -370.35,
-          "change_percent": -0.61,
+          "price": NaN,
+          "change": NaN,
+          "change_percent": NaN,
           "direction": "down",
-          "updated_at": "2026-12-25T21:30:09.400371+08:00",
+          "updated_at": "2026-12-26T03:41:31.482712+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -42,7 +42,7 @@
           "change": 22.99,
           "change_percent": 0.44,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.371073+08:00",
+          "updated_at": "2026-12-26T03:41:31.501398+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -55,7 +55,7 @@
           "change": 103.92,
           "change_percent": 0.46,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.368061+08:00",
+          "updated_at": "2026-12-26T03:41:31.467026+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -75,7 +75,7 @@
           "change": 52.49,
           "change_percent": 0.71,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.341542+08:00",
+          "updated_at": "2026-12-26T03:41:31.470048+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -88,7 +88,7 @@
           "change": 158.19,
           "change_percent": 0.63,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.337491+08:00",
+          "updated_at": "2026-12-26T03:41:31.455088+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -101,7 +101,7 @@
           "change": -88.02,
           "change_percent": -0.9,
           "direction": "down",
-          "updated_at": "2026-12-25T21:30:09.334131+08:00",
+          "updated_at": "2026-12-26T03:41:31.458970+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -121,7 +121,7 @@
           "change": 28.1,
           "change_percent": 0.78,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.354053+08:00",
+          "updated_at": "2026-12-26T03:41:31.493133+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -134,7 +134,7 @@
           "change": 0.15,
           "change_percent": 0.17,
           "direction": "up",
-          "updated_at": "2026-12-25T21:30:09.451490+08:00",
+          "updated_at": "2026-12-26T03:41:31.630647+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -147,7 +147,7 @@
           "change": -0.36,
           "change_percent": -0.44,
           "direction": "down",
-          "updated_at": "2026-12-25T21:30:09.489916+08:00",
+          "updated_at": "2026-12-26T03:41:31.716984+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
