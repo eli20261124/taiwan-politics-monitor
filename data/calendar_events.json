@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:47:13.553821+08:00",
+  "generated_at": "2026-12-28T07:39:59.563085+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
@@ -15,7 +15,7 @@
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-28T02:47:14.827326+08:00"
+      "fetched_at": "2026-12-28T07:40:00.664341+08:00"
     }
   ],
   "intl": [
@@ -31,7 +31,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-28T02:47:14.899344+08:00"
+      "fetched_at": "2026-12-28T07:40:00.807791+08:00"
     },
     {
       "event_id": "eu_4_2026-12-31",
@@ -45,7 +45,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-28T02:47:14.899397+08:00"
+      "fetched_at": "2026-12-28T07:40:00.807835+08:00"
     },
     {
       "event_id": "us_2_2027-01-01",
@@ -59,7 +59,7 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-28T02:47:14.899368+08:00"
+      "fetched_at": "2026-12-28T07:40:00.807812+08:00"
     },
     {
       "event_id": "us_3_2027-01-02",
@@ -73,7 +73,7 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-28T02:47:14.899383+08:00"
+      "fetched_at": "2026-12-28T07:40:00.807824+08:00"
     },
     {
       "event_id": "gb_5_2027-01-03",
@@ -87,7 +87,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-28T02:47:14.899410+08:00"
+      "fetched_at": "2026-12-28T07:40:00.807845+08:00"
     }
   ]
 }
