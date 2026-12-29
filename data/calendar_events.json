@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-29T09:43:31.276051+08:00",
+  "generated_at": "2026-12-29T17:22:30.882677+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
       "event_id": "tw_2027_2027-01-04",
       "company_id": "2027",
-      "company_name": "開線上法人說明會",
+      "company_name": "之線上法人說明會",
       "date": "2027-01-04",
       "time": "",
-      "title": "開線上法人說明會 2027",
+      "title": "之線上法人說明會 2027",
       "country": "TW",
       "flag": "🇹🇼",
       "impact": "routine",
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.504367+08:00"
+      "fetched_at": "2026-12-29T17:22:31.621504+08:00"
     },
     {
       "event_id": "tw_2027_2027-01-05",
@@ -30,7 +30,7 @@
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.506806+08:00"
+      "fetched_at": "2026-12-29T17:22:31.629737+08:00"
     }
   ],
   "intl": [
@@ -46,7 +46,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.584591+08:00"
+      "fetched_at": "2026-12-29T17:22:31.658716+08:00"
     },
     {
       "event_id": "eu_4_2027-01-01",
@@ -60,7 +60,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.584624+08:00"
+      "fetched_at": "2026-12-29T17:22:31.658758+08:00"
     },
     {
       "event_id": "us_2_2027-01-02",
@@ -74,7 +74,7 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.584607+08:00"
+      "fetched_at": "2026-12-29T17:22:31.658734+08:00"
     },
     {
       "event_id": "us_3_2027-01-03",
@@ -88,7 +88,7 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.584616+08:00"
+      "fetched_at": "2026-12-29T17:22:31.658746+08:00"
     },
     {
       "event_id": "gb_5_2027-01-04",
@@ -102,7 +102,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T09:43:32.584632+08:00"
+      "fetched_at": "2026-12-29T17:22:31.658808+08:00"
     }
   ]
 }
