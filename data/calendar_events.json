@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:14:39.962515+08:00",
+  "generated_at": "2026-12-29T09:43:31.276051+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
@@ -15,7 +15,7 @@
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.921131+08:00"
+      "fetched_at": "2026-12-29T09:43:32.504367+08:00"
     },
     {
       "event_id": "tw_2027_2027-01-05",
@@ -30,7 +30,7 @@
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.923115+08:00"
+      "fetched_at": "2026-12-29T09:43:32.506806+08:00"
     }
   ],
   "intl": [
@@ -46,7 +46,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.980623+08:00"
+      "fetched_at": "2026-12-29T09:43:32.584591+08:00"
     },
     {
       "event_id": "eu_4_2027-01-01",
@@ -60,7 +60,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.980656+08:00"
+      "fetched_at": "2026-12-29T09:43:32.584624+08:00"
     },
     {
       "event_id": "us_2_2027-01-02",
@@ -74,7 +74,7 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.980637+08:00"
+      "fetched_at": "2026-12-29T09:43:32.584607+08:00"
     },
     {
       "event_id": "us_3_2027-01-03",
@@ -88,7 +88,7 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.980647+08:00"
+      "fetched_at": "2026-12-29T09:43:32.584616+08:00"
     },
     {
       "event_id": "gb_5_2027-01-04",
@@ -102,7 +102,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T00:14:40.980664+08:00"
+      "fetched_at": "2026-12-29T09:43:32.584632+08:00"
     }
   ]
 }
