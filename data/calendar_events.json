@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:22:30.882677+08:00",
+  "generated_at": "2026-12-30T01:51:00.954980+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
@@ -15,7 +15,7 @@
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.621504+08:00"
+      "fetched_at": "2026-12-30T01:51:01.693531+08:00"
     },
     {
       "event_id": "tw_2027_2027-01-05",
@@ -30,13 +30,28 @@
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.629737+08:00"
+      "fetched_at": "2026-12-30T01:51:01.695239+08:00"
+    },
+    {
+      "event_id": "tw_2027_2027-01-06",
+      "company_id": "2027",
+      "company_name": "年亞洲金融企業日",
+      "date": "2027-01-06",
+      "time": "",
+      "title": "年亞洲金融企業日 2027",
+      "country": "TW",
+      "flag": "🇹🇼",
+      "impact": "routine",
+      "source": "yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "timezone": "Asia/Taipei",
+      "fetched_at": "2026-12-30T01:51:01.693645+08:00"
     }
   ],
   "intl": [
     {
-      "event_id": "us_1_2026-12-31",
-      "date": "2026-12-31",
+      "event_id": "us_1_2027-01-01",
+      "date": "2027-01-01",
       "time": "20:00",
       "title": "US CPI Release",
       "event_name": "US CPI Release",
@@ -46,11 +61,11 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.658716+08:00"
+      "fetched_at": "2026-12-30T01:51:01.780353+08:00"
     },
     {
-      "event_id": "eu_4_2027-01-01",
-      "date": "2027-01-01",
+      "event_id": "eu_4_2027-01-02",
+      "date": "2027-01-02",
       "time": "17:00",
       "title": "EU CPI Flash Estimate",
       "event_name": "EU CPI Flash Estimate",
@@ -60,11 +75,11 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.658758+08:00"
+      "fetched_at": "2026-12-30T01:51:01.780394+08:00"
     },
     {
-      "event_id": "us_2_2027-01-02",
-      "date": "2027-01-02",
+      "event_id": "us_2_2027-01-03",
+      "date": "2027-01-03",
       "time": "20:00",
       "title": "US Non-farm Payrolls",
       "event_name": "US Non-farm Payrolls",
@@ -74,11 +89,11 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.658734+08:00"
+      "fetched_at": "2026-12-30T01:51:01.780370+08:00"
     },
     {
-      "event_id": "us_3_2027-01-03",
-      "date": "2027-01-03",
+      "event_id": "us_3_2027-01-04",
+      "date": "2027-01-04",
       "time": "02:00",
       "title": "Fed Speaker / FOMC Commentary",
       "event_name": "Fed Speaker / FOMC Commentary",
@@ -88,11 +103,11 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.658746+08:00"
+      "fetched_at": "2026-12-30T01:51:01.780383+08:00"
     },
     {
-      "event_id": "gb_5_2027-01-04",
-      "date": "2027-01-04",
+      "event_id": "gb_5_2027-01-05",
+      "date": "2027-01-05",
       "time": "14:00",
       "title": "UK GDP / Economic Update",
       "event_name": "UK GDP / Economic Update",
@@ -102,7 +117,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-29T17:22:31.658808+08:00"
+      "fetched_at": "2026-12-30T01:51:01.780405+08:00"
     }
   ]
 }
