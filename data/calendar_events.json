@@ -1,57 +1,27 @@
 {
-  "generated_at": "2026-12-31T20:06:33.183874+08:00",
+  "generated_at": "2027-01-01T04:51:07.065351+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
-      "event_id": "tw_2027_2027-01-04",
-      "company_id": "2027",
-      "company_name": "國內",
-      "date": "2027-01-04",
-      "time": "",
-      "title": "國內 2027",
-      "country": "TW",
-      "flag": "🇹🇼",
-      "impact": "routine",
-      "source": "yahoo",
-      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
-      "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.582857+08:00"
-    },
-    {
-      "event_id": "tw_2027_2027-01-05",
-      "company_id": "2027",
-      "company_name": "國內",
-      "date": "2027-01-05",
-      "time": "",
-      "title": "國內 2027",
-      "country": "TW",
-      "flag": "🇹🇼",
-      "impact": "routine",
-      "source": "yahoo",
-      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
-      "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.582951+08:00"
-    },
-    {
-      "event_id": "tw_2027_2027-01-06",
-      "company_id": "2027",
-      "company_name": "年亞洲金融企業日",
+      "event_id": "tw_2026_2027-01-06",
+      "company_id": "2026",
+      "company_name": "法說會",
       "date": "2027-01-06",
       "time": "",
-      "title": "年亞洲金融企業日 2027",
+      "title": "法說會 2026",
       "country": "TW",
       "flag": "🇹🇼",
       "impact": "routine",
       "source": "yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.581580+08:00"
+      "fetched_at": "2027-01-01T04:51:08.097366+08:00"
     }
   ],
   "intl": [
     {
-      "event_id": "us_1_2027-01-02",
-      "date": "2027-01-02",
+      "event_id": "us_1_2027-01-03",
+      "date": "2027-01-03",
       "time": "20:00",
       "title": "US CPI Release",
       "event_name": "US CPI Release",
@@ -61,11 +31,11 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.622958+08:00"
+      "fetched_at": "2027-01-01T04:51:08.409921+08:00"
     },
     {
-      "event_id": "eu_4_2027-01-03",
-      "date": "2027-01-03",
+      "event_id": "eu_4_2027-01-04",
+      "date": "2027-01-04",
       "time": "17:00",
       "title": "EU CPI Flash Estimate",
       "event_name": "EU CPI Flash Estimate",
@@ -75,11 +45,11 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.622997+08:00"
+      "fetched_at": "2027-01-01T04:51:08.409955+08:00"
     },
     {
-      "event_id": "us_2_2027-01-04",
-      "date": "2027-01-04",
+      "event_id": "us_2_2027-01-05",
+      "date": "2027-01-05",
       "time": "20:00",
       "title": "US Non-farm Payrolls",
       "event_name": "US Non-farm Payrolls",
@@ -89,11 +59,11 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.622975+08:00"
+      "fetched_at": "2027-01-01T04:51:08.409938+08:00"
     },
     {
-      "event_id": "us_3_2027-01-05",
-      "date": "2027-01-05",
+      "event_id": "us_3_2027-01-06",
+      "date": "2027-01-06",
       "time": "02:00",
       "title": "Fed Speaker / FOMC Commentary",
       "event_name": "Fed Speaker / FOMC Commentary",
@@ -103,11 +73,11 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.622986+08:00"
+      "fetched_at": "2027-01-01T04:51:08.409946+08:00"
     },
     {
-      "event_id": "gb_5_2027-01-06",
-      "date": "2027-01-06",
+      "event_id": "gb_5_2027-01-07",
+      "date": "2027-01-07",
       "time": "14:00",
       "title": "UK GDP / Economic Update",
       "event_name": "UK GDP / Economic Update",
@@ -117,7 +87,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2026-12-31T20:06:34.623008+08:00"
+      "fetched_at": "2027-01-01T04:51:08.409962+08:00"
     }
   ]
 }
