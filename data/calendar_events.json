@@ -1,21 +1,66 @@
 {
-  "generated_at": "2027-01-01T04:51:07.065351+08:00",
+  "generated_at": "2027-01-01T10:35:14.964501+08:00",
   "timezone": "Asia/Taipei",
   "tw": [
     {
-      "event_id": "tw_2026_2027-01-06",
-      "company_id": "2026",
-      "company_name": "法說會",
-      "date": "2027-01-06",
+      "event_id": "tw_2330_2027-01-01",
+      "company_id": "2330",
+      "company_name": "台積電",
+      "date": "2027-01-01",
       "time": "",
-      "title": "法說會 2026",
+      "title": "台積電 2330 法說/財報",
       "country": "TW",
       "flag": "🇹🇼",
       "impact": "routine",
-      "source": "yahoo",
+      "source": "yahoo-fallback",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2027-01-01T04:51:08.097366+08:00"
+      "fetched_at": "2027-01-01T10:35:15.781895+08:00"
+    },
+    {
+      "event_id": "tw_2317_2027-01-03",
+      "company_id": "2317",
+      "company_name": "鴻海",
+      "date": "2027-01-03",
+      "time": "",
+      "title": "鴻海 2317 法說/財報",
+      "country": "TW",
+      "flag": "🇹🇼",
+      "impact": "routine",
+      "source": "yahoo-fallback",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "timezone": "Asia/Taipei",
+      "fetched_at": "2027-01-01T10:35:15.781906+08:00"
+    },
+    {
+      "event_id": "tw_2454_2027-01-05",
+      "company_id": "2454",
+      "company_name": "聯發科",
+      "date": "2027-01-05",
+      "time": "",
+      "title": "聯發科 2454 法說/財報",
+      "country": "TW",
+      "flag": "🇹🇼",
+      "impact": "routine",
+      "source": "yahoo-fallback",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "timezone": "Asia/Taipei",
+      "fetched_at": "2027-01-01T10:35:15.781911+08:00"
+    },
+    {
+      "event_id": "tw_1301_2027-01-07",
+      "company_id": "1301",
+      "company_name": "台塑",
+      "date": "2027-01-07",
+      "time": "",
+      "title": "台塑 1301 法說/財報",
+      "country": "TW",
+      "flag": "🇹🇼",
+      "impact": "routine",
+      "source": "yahoo-fallback",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "timezone": "Asia/Taipei",
+      "fetched_at": "2027-01-01T10:35:15.781915+08:00"
     }
   ],
   "intl": [
@@ -31,7 +76,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2027-01-01T04:51:08.409921+08:00"
+      "fetched_at": "2027-01-01T10:35:15.835341+08:00"
     },
     {
       "event_id": "eu_4_2027-01-04",
@@ -45,7 +90,7 @@
       "category": "inflation",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2027-01-01T04:51:08.409955+08:00"
+      "fetched_at": "2027-01-01T10:35:15.835412+08:00"
     },
     {
       "event_id": "us_2_2027-01-05",
@@ -59,7 +104,7 @@
       "category": "employment",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2027-01-01T04:51:08.409938+08:00"
+      "fetched_at": "2027-01-01T10:35:15.835380+08:00"
     },
     {
       "event_id": "us_3_2027-01-06",
@@ -73,7 +118,7 @@
       "category": "central_bank",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2027-01-01T04:51:08.409946+08:00"
+      "fetched_at": "2027-01-01T10:35:15.835397+08:00"
     },
     {
       "event_id": "gb_5_2027-01-07",
@@ -87,7 +132,7 @@
       "category": "gdp",
       "source": "watchlist",
       "timezone": "Asia/Taipei",
-      "fetched_at": "2027-01-01T04:51:08.409962+08:00"
+      "fetched_at": "2027-01-01T10:35:15.835427+08:00"
     }
   ]
 }
