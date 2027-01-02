@@ -1,26 +1,25 @@
 {
   "status": "ok",
   "timezone": "Asia/Taipei",
-  "updated_at": "2027-01-02T19:16:15.154377+08:00",
+  "updated_at": "2027-01-03T02:10:16.188425+08:00",
   "groups": [
     {
       "label": "Asia",
       "count": 4,
-      "active": 2,
+      "active": 4,
       "items": [
         {
           "symbol": "^TWII",
           "name": "Taiwan",
           "group": "Asia",
-          "price": null,
-          "change": null,
-          "change_percent": null,
-          "direction": "flat",
-          "updated_at": "2027-01-02T19:16:14.846245+08:00",
+          "price": 38835.27,
+          "change": -240.64,
+          "change_percent": -0.62,
+          "direction": "down",
+          "updated_at": "2027-01-03T02:10:16.098227+08:00",
           "timezone": "Asia/Taipei",
-          "source": "fallback",
-          "status": "unavailable",
-          "message": "database is locked"
+          "source": "yfinance",
+          "status": "ok"
         },
         {
           "symbol": "^N225",
@@ -30,7 +29,7 @@
           "change": 304.65,
           "change_percent": 0.5,
           "direction": "up",
-          "updated_at": "2027-01-02T19:16:15.140931+08:00",
+          "updated_at": "2027-01-03T02:10:16.110901+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -39,15 +38,14 @@
           "symbol": "^KS11",
           "name": "Korea",
           "group": "Asia",
-          "price": null,
-          "change": null,
-          "change_percent": null,
-          "direction": "flat",
-          "updated_at": "2027-01-02T19:16:14.846162+08:00",
+          "price": 5177.8,
+          "change": -60.64,
+          "change_percent": -1.16,
+          "direction": "down",
+          "updated_at": "2027-01-03T02:10:16.104344+08:00",
           "timezone": "Asia/Taipei",
-          "source": "fallback",
-          "status": "unavailable",
-          "message": "database is locked"
+          "source": "yfinance",
+          "status": "ok"
         },
         {
           "symbol": "^HSI",
@@ -57,7 +55,7 @@
           "change": 49.67,
           "change_percent": 0.22,
           "direction": "up",
-          "updated_at": "2027-01-02T19:16:15.153467+08:00",
+          "updated_at": "2027-01-03T02:10:16.121810+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -77,7 +75,7 @@
           "change": -65.83,
           "change_percent": -0.9,
           "direction": "down",
-          "updated_at": "2027-01-02T19:16:15.112202+08:00",
+          "updated_at": "2027-01-03T02:10:16.070246+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -90,7 +88,7 @@
           "change": -236.65,
           "change_percent": -0.96,
           "direction": "down",
-          "updated_at": "2027-01-02T19:16:15.147803+08:00",
+          "updated_at": "2027-01-03T02:10:16.082970+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -103,7 +101,7 @@
           "change": -151.43,
           "change_percent": -1.6,
           "direction": "down",
-          "updated_at": "2027-01-02T19:16:15.127074+08:00",
+          "updated_at": "2027-01-03T02:10:16.091327+08:00",
           "timezone": "Asia/Taipei",
           "source": "yfinance",
           "status": "ok"
@@ -123,7 +121,7 @@
           "change": null,
           "change_percent": null,
           "direction": "flat",
-          "updated_at": "2027-01-02T19:16:15.114826+08:00",
+          "updated_at": "2027-01-03T02:10:16.075037+08:00",
           "timezone": "Asia/Taipei",
           "source": "fallback",
           "status": "unavailable",
@@ -137,7 +135,7 @@
           "change": null,
           "change_percent": null,
           "direction": "flat",
-          "updated_at": "2027-01-02T19:16:15.102490+08:00",
+          "updated_at": "2027-01-03T02:10:16.181251+08:00",
           "timezone": "Asia/Taipei",
           "source": "fallback",
           "status": "unavailable",
@@ -151,7 +149,7 @@
           "change": null,
           "change_percent": null,
           "direction": "flat",
-          "updated_at": "2027-01-02T19:16:15.114255+08:00",
+          "updated_at": "2027-01-03T02:10:16.187809+08:00",
           "timezone": "Asia/Taipei",
           "source": "fallback",
           "status": "unavailable",
